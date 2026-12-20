@@ -8,7 +8,7 @@ An advanced, offline-first research AI system built with a biologically-inspired
 
 The implementation of *Cognitive AI Architecture* also serves as a useful demonstration of how **Cognitive Resonance thinking systems lead to a reduction of doublethink, dissonance, and confusion, encourage critical thinking patterns, and lead to truth seeking behavior, regardless of whether the intelligence is organic or artificial.**
 
-[For future discussion, consider Azeem's forthcoming book: The Theory of Cognitive Resonance. Cognitive Resonance has been proven and demonstrated in humans -- now it's demonstrated in artificial intelligence as well...]
+[For future discussion, consider Azeem's forthcoming book: The Theory of Cognitive Resonance. Cognitive Resonance has been proven in humans -- now it's demonstrated in artificial intelligence as well...]
 
 ## Cognitive Architecture
 
